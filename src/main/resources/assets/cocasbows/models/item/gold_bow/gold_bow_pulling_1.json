@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "cocasbows:item/gold_bow/gold_bow_pulling_1"
+  }
+}

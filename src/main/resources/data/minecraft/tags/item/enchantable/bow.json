@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "cocasbows:iron_bow",
+    "cocasbows:gold_bow",
+    "cocasbows:diamond_bow",
+    "cocasbows:netherite_bow"
+  ]
+}

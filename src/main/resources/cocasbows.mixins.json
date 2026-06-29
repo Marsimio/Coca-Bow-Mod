@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.marsim.cocasbows.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AbstractArrowMixin"
+  ],
+  "client": [
+    "ArrowRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

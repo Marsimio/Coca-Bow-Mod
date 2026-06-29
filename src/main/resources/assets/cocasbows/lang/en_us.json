@@ -1,0 +1,16 @@
+{
+  "itemGroup.cocasbows": "Coca's Bows",
+
+  "item.cocasbows.iron_bow": "Iron Bow",
+  "item.cocasbows.gold_bow": "Golden Bow",
+  "item.cocasbows.diamond_bow": "Diamond Bow",
+  "item.cocasbows.netherite_bow": "Netherite Bow",
+
+  "cocasbows.configuration.title": "Coca's Bows Configs",
+  "cocasbows.configuration.section.cocasbows.common.toml": "Coca's Bows Configs",
+  "cocasbows.configuration.section.cocasbows.common.toml.title": "Coca's Bows Configs",
+  "cocasbows.configuration.items": "Item List",
+  "cocasbows.configuration.logDirtBlock": "Log Dirt Block",
+  "cocasbows.configuration.magicNumberIntroduction": "Magic Number Text",
+  "cocasbows.configuration.magicNumber": "Magic Number"
+}
